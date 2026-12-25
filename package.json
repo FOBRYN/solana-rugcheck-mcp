@@ -1,0 +1,15 @@
+{
+  "name": "solana-rugcheck-mcp",
+  "version": "1.0.0",
+  "description": "Remote Streamable HTTP MCP server for Solana SPL / Token-2022 rug-risk checks, mint/freeze authority inspection, DEX liquidity previews, and dual-rail Solana x402 API discovery.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FOBRYN/solana-rugcheck-mcp.git"
+  },
+  "keywords": ["mcp", "solana", "rugcheck", "spl-token", "token-2022", "pumpfun", "raydium", "x402", "usdc"]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.FOBRYN/solana-rugcheck-mcp",
+  "title": "Solana RugCheck & DEX Liquidity MCP",
+  "description": "Solana SPL/Token-2022 rug check, mint/freeze authority audit, and Raydium/PumpSwap DEX liquidity.",
+  "repository": {
+    "url": "https://github.com/FOBRYN/solana-rugcheck-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chainlens-web.dlagdhi.workers.dev/mcp/solana"
+    }
+  ]
+}
